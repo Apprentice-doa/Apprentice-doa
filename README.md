@@ -30,7 +30,7 @@ I'm a **Senior AI Engineer and Data Scientist** based in Lagos, Nigeria, with **
 I specialize in the full AI lifecycle: from data engineering and model training to LLM orchestration, multi-agent systems, and cloud-native MLOps on AWS, GCP, and Azure. I don't just build models; I build systems that enterprises trust.
 
 - 🏆 **Kaggle Expert**: Global Rank **#416**
-- 🥇 **4x Hackathon Winner**: including 1st Place at Zaka 2023 AI Challenge & Deep Learning IndabaX Nigeria
+- 🥇 **5x Hackathon Winner**: including- Winner, 2026 University Hackathon by Carnegie Mellon University, 1st Place at Zaka 2023 AI Challenge, and Deep Learning IndabaX Nigeria
 - 🎙️ **International Speaker**: PyCon Kenya 2025 · Datafest Africa 2024 · Black in Robotics 2025 (USA)
 - 🏫 **AI Faculty**, Univaciti TeSA Program: training the next generation of production-ready AI engineers
 - ☁️ Contributed to Qucoon's **AWS AI Competency** in Generative AI & Machine Learning Services
