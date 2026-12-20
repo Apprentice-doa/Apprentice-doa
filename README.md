@@ -132,9 +132,10 @@ I am further interested in federated learning frameworks for collaborative model
 | | Achievement |
 |---|---|
 | 🏆 | Deep Learning Indaba 2026: **Best Poster Award** — *Does Federated Learning Need a Crowd?* (Poster GP-80) |
+| 🥇 | Winner, 2026 University Hackathon by Carnegie Mellon University: Climate Risk and Health Prediction Challenge |
 | 🥇 | Zaka 2023 AI Challenge: **1st Place** (Team Synergy) |
 | 🥉 | Deep Learning IndabaX Nigeria Hackathon: **3rd Place** |
-| 🏅 | **4x Hackathon Winner** overall |
+| 🏅 | **5x Hackathon Winner** overall |
 | 🎖️ | Kaggle Expert: Global Rank **#416** |
 | 🎙️ | Speaker: PyCon Kenya 2025 · Datafest Africa 2024 · Black in Robotics 2025 (USA) |
 | ☁️ | Contributed to Qucoon's **AWS AI Competency**: Generative AI & ML Services |
